@@ -1,0 +1,6 @@
+{
+  "name": "AI Workflow Orchestrator",
+  "description": "A multi-AI automation platform to build, manage, and execute complex workflows. Use templates or build from scratch to connect AI models and services for tasks like content creation, customer support, and data analysis.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
